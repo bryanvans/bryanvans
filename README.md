@@ -1,21 +1,48 @@
-# Hi there, I'm Bryan - [Bryan Evans](https://www.instagram.com/bryann_xyz/?utm_source=ig_web_button_share_sheet) 👋
-## About me:
-- 📘 I’m currently study at IT Del
-- 🌱 I’m currently learning UI Design 
-- 👯 I’m looking to collaborate on UI Design and data automation projects.
-- 🤔 I’m looking for suggestions for UI design project ideas.
-- 💬 Ask me about anything
-- 📫 How to reach me: bryanaja92@gmail.com
+# Hi, I'm Bryan Evans Simamora 👋
 
-## Education:
+### Junior Software QA | Manual Testing
 
-#### 1. [Institut Teknologi Del](https://www.del.ac.id/) | Bachelor's degree in Information Systems | Sumut `2022-2026`
+Information Systems graduate from Institut Teknologi Del with internship experience as a Software Quality Assurance Intern at PT. Xtend Indonesia. I focus on manual testing: designing test cases, finding bugs, and documenting them clearly.
 
- #### 2. [SMAN 22 Kab.Tangerang](https://sman22kabtng.sch.id/) | MIPA | Tangerang `2019-2022`
+## About me
 
-### Connect with me:
+- 🧪 Software QA Intern at PT. Xtend Indonesia (June 2025 – August 2025)
+- 🔍 Experience in manual functional, non-functional, and system testing
+- 🐞 Bug tester on university web projects using Katalon
+- 🎯 Looking for Junior QA / Manual Tester opportunities
+- 📫 Reach me: [bryanaja92@gmail.com](mailto:bryanaja92@gmail.com) | [LinkedIn](https://www.linkedin.com/in/bryan-evans-simamora-823133245)
 
-[![website](./img/instagram-light.svg)](https://www.instagram.com/bryann_xyz/?utm_source=ig_web_button_share_sheet#gh-light-mode-only)
-[![website](./img/instagram-dark.svg)](https://www.instagram.com/bryann_xyz/?utm_source=ig_web_button_share_sheet#gh-dark-mode-only)
+## Experience
 
+**Software Quality Assurance Intern – PT. Xtend Indonesia** (June 2025 – August 2025)
 
+- Executed manual functional, non-functional, and system testing on 2 applications
+- Tested *Smash QA AZ*, an agriculture application for palm oil plantation workers (client: PT. Socfin Indonesia)
+- Tested the internal employee attendance application of PT. Xtend Indonesia
+- Designed test scenarios and test cases, documented testing results, and reported bugs
+
+## Skills
+
+| Area | Skills |
+|---|---|
+| Testing | Manual Testing, Functional Testing, Non-Functional Testing, System Testing |
+| Test Management | Test Scenario & Test Case Design, Bug Reporting & Defect Tracking, Test Documentation |
+| Tools | Jira, Postman, Katalon, Microsoft Excel, Google Spreadsheet |
+| Technical | SQL, Git / GitHub |
+
+## Projects
+
+- **HKBP Sigumpar Website** (PSI course): bug tester, tested with Katalon and documented bugs in a spreadsheet
+- **Sumatransport Website** (PPW course): bug tester, tested with Katalon and documented bugs in a spreadsheet
+
+<!-- TODO: link each project to its repository, e.g. [ppw](https://github.com/bryanvans/ppw), and add a README inside it -->
+<!-- TODO: after creating the qa-portfolio repository, add: - **[QA Portfolio](https://github.com/bryanvans/qa-portfolio)**: sample test cases and bug reports -->
+
+## Certifications
+
+- SQL (Advanced) – HackerRank (September 2026)
+- Kaggle: Intro to Machine Learning (February 2026)
+
+## Education
+
+**Institut Teknologi Del** | Bachelor of Information Systems | 2022 – 2026
