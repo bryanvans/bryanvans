@@ -1,48 +1,81 @@
 # Hi, I'm Bryan Evans Simamora 👋
 
-### Junior Software QA | Manual Testing
+### Information Systems Graduate | IT Enthusiast
 
-Information Systems graduate from Institut Teknologi Del with internship experience as a Software Quality Assurance Intern at PT. Xtend Indonesia. I focus on manual testing: designing test cases, finding bugs, and documenting them clearly.
+An Information Systems graduate from Institut Teknologi Del with a strong interest in technology, software development, data analysis, and information systems. I enjoy exploring new technologies, solving problems, and developing my technical skills through academic projects, practical experience, and continuous learning.
 
-## About me
+I have experience in Software Quality Assurance, web application testing, database management, and data analysis. I am always eager to learn, adapt, and contribute to creating effective technology solutions.
 
-- 🧪 Software QA Intern at PT. Xtend Indonesia (June 2025 – August 2025)
-- 🔍 Experience in manual functional, non-functional, and system testing
-- 🐞 Bug tester on university web projects using Katalon
-- 🎯 Looking for Junior QA / Manual Tester opportunities
-- 📫 Reach me: [bryanaja92@gmail.com](mailto:bryanaja92@gmail.com) | [LinkedIn](https://www.linkedin.com/in/bryan-evans-simamora-823133245)
+---
+
+## About Me
+
+- 🎓 Bachelor's Degree in Information Systems from Institut Teknologi Del (2022–2026).
+- 💻 Interested in Software Development, IT, Data Analysis, and Software Quality Assurance.
+- 🧪 Experienced in manual software testing through an internship at PT. Xtend Indonesia.
+- 📊 Worked on an academic final project involving synthetic healthcare data using GPT-4.
+- 🌱 Continuously improving my technical and professional skills through online learning and hands-on projects.
+- 🎯 Open to opportunities in IT, Software Development, Quality Assurance, and Data-related roles.
+- 📫 Reach me at: **[bryanaja92@gmail.com](mailto:bryanaja92@gmail.com)**
 
 ## Experience
 
-**Software Quality Assurance Intern – PT. Xtend Indonesia** (June 2025 – August 2025)
+**Software Quality Assurance Intern – PT. Xtend Indonesia**  
+*June 2025 – August 2025*
 
-- Executed manual functional, non-functional, and system testing on 2 applications
-- Tested *Smash QA AZ*, an agriculture application for palm oil plantation workers (client: PT. Socfin Indonesia)
-- Tested the internal employee attendance application of PT. Xtend Indonesia
-- Designed test scenarios and test cases, documented testing results, and reported bugs
+- Performed manual functional, non-functional, and system testing on two applications.
+- Tested *Smash QA AZ*, an agriculture application for palm oil plantation workers (client: PT. Socfin Indonesia).
+- Tested the internal employee attendance application of PT. Xtend Indonesia.
+- Designed test scenarios and test cases.
+- Documented testing results and reported identified bugs.
 
-## Skills
+## Technical Skills
 
-| Area | Skills |
+| Category | Skills |
 |---|---|
-| Testing | Manual Testing, Functional Testing, Non-Functional Testing, System Testing |
-| Test Management | Test Scenario & Test Case Design, Bug Reporting & Defect Tracking, Test Documentation |
-| Tools | Jira, Postman, Katalon, Microsoft Excel, Google Spreadsheet |
-| Technical | SQL, Git / GitHub |
+| Programming | Java, PHP, Python, JavaScript |
+| Database | SQL, MySQL, PostgreSQL |
+| Software Testing | Manual Testing, Functional Testing, System Testing, Bug Reporting |
+| Data Analysis | Microsoft Excel, Power BI, Data Analysis |
+| Development & Tools | Git, GitHub, Postman, Katalon |
+| Productivity | Microsoft Office, Google Workspace, Google Spreadsheet |
 
 ## Projects
 
-- **HKBP Sigumpar Website** (PSI course): bug tester, tested with Katalon and documented bugs in a spreadsheet
-- **Sumatransport Website** (PPW course): bug tester, tested with Katalon and documented bugs in a spreadsheet
+**1. Synthetic Healthcare Data Generation – Final Project**
 
-<!-- TODO: link each project to its repository, e.g. [ppw](https://github.com/bryanvans/ppw), and add a README inside it -->
-<!-- TODO: after creating the qa-portfolio repository, add: - **[QA Portfolio](https://github.com/bryanvans/qa-portfolio)**: sample test cases and bug reports -->
+- Explored synthetic healthcare tabular data generation using GPT-4.
+- Compared synthetic data generation approaches, including CTGAN, TVAE, and GPT-4.
+- Evaluated data quality, fidelity, and utility across healthcare datasets.
+
+**2. HKBP Sigumpar Website – PSI Course Project**
+
+- Participated as a bug tester for a university web application project.
+- Performed testing using Katalon.
+- Documented identified bugs and testing results in a spreadsheet.
+
+**3. Sumatransport Website – PPW Course Project**
+
+- Participated as a bug tester for a university web development project.
+- Tested application functionality using Katalon.
+- Documented bugs and testing results in a spreadsheet.
 
 ## Certifications
 
-- SQL (Advanced) – HackerRank (September 2026)
-- Kaggle: Intro to Machine Learning (February 2026)
+- **SQL (Advanced)** – HackerRank (September 2026)
+- **Intro to Machine Learning** – Kaggle (February 2026)
 
 ## Education
 
-**Institut Teknologi Del** | Bachelor of Information Systems | 2022 – 2026
+**Institut Teknologi Del**  
+Bachelor of Information Systems  
+2022 – 2026
+
+## Let's Connect
+
+- **Email:** [bryanaja92@gmail.com](mailto:bryanaja92@gmail.com)
+- **LinkedIn:** [Bryan Evans Simamora](https://www.linkedin.com/in/bryan-evans-simamora-823133245)
+
+---
+
+*Always learning, exploring, and growing in technology.* 🚀
